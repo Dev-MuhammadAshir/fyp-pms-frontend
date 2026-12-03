@@ -1,5 +1,29 @@
-node_modules
-dist
-dist-ssr
+# Dependencies
+node_modules/
+
+# Environment (NEVER commit — contains JWT secrets, DB password)
+.env
 .env.local
-*.local
+.env.*.local
+
+# Build output
+dist/
+build/
+coverage/
+
+# Logs
+*.log
+logs/
+
+# Uploads (local file storage during dev)
+uploads/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
